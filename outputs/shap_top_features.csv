@@ -1,0 +1,11 @@
+feature,mean_abs_shap
+checking_account_status_no_account,0.6188589
+credit_amount,0.44219968
+credit_per_month,0.36942875
+duration_months,0.356642
+credit_history_critical_account,0.33698025
+checking_account_status_lt_0_DM,0.21833672
+other_installment_plans_none,0.20882832
+age,0.17230436
+purpose_car_used,0.15865059
+savings_account_lt_100_DM,0.15145941
